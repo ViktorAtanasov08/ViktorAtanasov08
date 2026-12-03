@@ -19,6 +19,7 @@ I build practical software for small businesses and athletes. I'm a final-year p
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 
@@ -26,6 +27,7 @@ I build practical software for small businesses and athletes. I'm a final-year p
 
 | Project | Stack | What it does |
 | --- | --- | --- |
+| [TapStay](https://github.com/ViktorAtanasov08/tapstay) · [live demo](https://tap-stay.rough-lab-a334.workers.dev/) | JavaScript, Supabase (PostgreSQL), Cloudflare | Guest page + host dashboard for short-term rentals: QR guest page, live chat with the host, ownership check, 12 languages, door code released only during the stay. |
 | [TrainingLog](https://github.com/ViktorAtanasov08/training-log) | C#, ASP.NET Core MVC | Workout journal: log exercises, sets, reps and weights, with server-side validation and automated HTTP tests. |
 | [LeaveManager](https://github.com/ViktorAtanasov08/leave-manager) | C#, ASP.NET Core MVC | Leave requests with employee and manager roles, approval workflow, weekday balances and overlap checks. |
 | [StoreMetrics](https://github.com/ViktorAtanasov08/store-metrics) | Python, SQLite | Sales CSV imports with validation and transaction-safe duplicate handling, SQL summaries and monthly HTML reports, with tests. |
